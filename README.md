@@ -1,6 +1,6 @@
 # Island Breakout: Operation Suriname
 
-Jogo de plataforma em estilo 16-bit, que roda no navegador sem instalar nada. **Versão de teste (v5).**
+Jogo de plataforma em estilo 16-bit, que roda no navegador sem instalar nada. **Versão de teste (v6).**
 
 - **Jogar no PC:** https://paulooesper-lab.github.io/island-breakout/
 - **Jogar no celular:** https://paulooesper-lab.github.io/island-breakout/celular.html
